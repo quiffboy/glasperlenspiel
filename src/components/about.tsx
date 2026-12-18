@@ -4,7 +4,7 @@ export const About = ({ showQuote }: { showQuote: boolean }) => {
             <div className="row py-4">
                 <div className="col-lg-9 col-md-12 mx-auto">
                     <h1 className="fw-light heading text-uppercase ls-1">&middot;&nbsp; The Sisters of Mercy &nbsp;&middot;</h1>
-                    <h1 className="fw-light heading text-uppercase ls-1">Glasperlenspiel<span className="d-none d-md-inline"> - 1998 - 2003</span></h1>
+                    <h1 className="fw-light heading text-uppercase ls-1">Glasperlenspiel<span className="d-none d-md-inline"> - 1997- 2003</span></h1>
                     {showQuote && (
                         <div className="pt-2">
                             <blockquote className="mt-4 mb-0 fs-5 fw-light">

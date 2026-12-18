@@ -44,7 +44,7 @@ export function Header() {
                                 <Dropdown.Menu>
                                     <Dropdown.Item href="https://scrapbook.myheartland.co.uk">Scrapbook <span className="text-secondary">1982 - 1985</span></Dropdown.Item>
                                     <Dropdown.Item href="https://utr.myheartland.co.uk/">Underneath The Rock <span className="text-secondary">1990 - 1997</span></Dropdown.Item>
-                                    <Dropdown.Item href="https://gps.myheartland.co.uk/">Glasperlenspiel <span className="text-secondary">1998 - 2003</span></Dropdown.Item>
+                                    <Dropdown.Item href="https://gps.myheartland.co.uk/">Glasperlenspiel <span className="text-secondary">1997 - 2003</span></Dropdown.Item>
                                 </Dropdown.Menu>
                             </Dropdown>
                             <a href="https://x.com/heartlandforum" className="ms-3 me-3 text-white" title="Follow us on X/Twitter">
@@ -88,7 +88,7 @@ export function Header() {
                             <FaBook className="me-2 mb-1" />Underneath The Rock 1990 - 1997
                         </a>
                         <a href="https://gps.myheartland.co.uk/" className="nav-link offcanvas-nav-link my-1" title="Glasperlenspiel" onClick={() => setShowNav(false)}>
-                            <FaBook className="me-2 mb-1" />Glasperlenspiel 1998 - 2003
+                            <FaBook className="me-2 mb-1" />Glasperlenspiel 1997 - 2003
                         </a>
                         <a href="https://x.com/heartlandforum" className="nav-link offcanvas-nav-link my-1" title="Follow us on X/Twitter" onClick={() => setShowNav(false)}>
                             <FaXTwitter className="me-2 mb-1" />X / Twitter
