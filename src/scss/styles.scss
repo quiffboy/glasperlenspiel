@@ -1,0 +1,206 @@
+.ls-1 {
+  letter-spacing: -1px;
+}
+
+.bg-utr {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.95)),
+    url(https://cf-assets.myheartland.co.uk/utr/1500x500.jpeg);
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.bg-utr-content {
+  background-color: #161616;
+}
+
+.navbar-fade {
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.3));
+}
+
+.offcanvas-nav-link {
+  color: #fff;
+  transition: color 0.15s ease-in-out;
+}
+
+.offcanvas-nav-link:hover,
+.offcanvas-nav-link:focus-visible,
+.offcanvas-nav-link:active {
+  color: #adb5bd;
+}
+
+.bg-utr-content .card {
+  --bs-card-bg: #222222;
+}
+
+[data-bs-theme="light"] .bg-utr-content {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+[data-bs-theme="light"] .bg-utr-content .card {
+  --bs-card-bg: var(--bs-secondary-bg);
+}
+
+.ls-2 {
+  letter-spacing: -2px;
+}
+
+.scroll-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  z-index: 100;
+  cursor: pointer;
+  transition: opacity 0.3s ease-in-out;
+  opacity: 0;
+}
+
+.scroll-to-top.visible {
+  opacity: 0.8;
+}
+
+
+.bd-placeholder-img {
+    font-size: 1.125rem;
+    text-anchor: middle;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+}
+
+@media (min-width: 768px) {
+    .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+    }
+}
+
+.b-example-divider {
+    width: 100%;
+    height: 3rem;
+    background-color: #0000001a;
+    border: solid rgba(0, 0, 0, 0.15);
+    border-width: 1px 0;
+    box-shadow:
+        inset 0 0.5em 1.5em #0000001a,
+        inset 0 0.125em 0.5em #00000026;
+}
+
+.b-example-vr {
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 100vh;
+}
+
+.bi {
+    vertical-align: -0.125em;
+    fill: currentColor;
+}
+
+.nav-scroller {
+    position: relative;
+    z-index: 2;
+    height: 2.75rem;
+    overflow-y: hidden;
+}
+
+.nav-scroller .nav {
+    display: flex;
+    flex-wrap: nowrap;
+    padding-bottom: 1rem;
+    margin-top: -1px;
+    overflow-x: auto;
+    text-align: center;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+}
+
+.btn-bd-primary {
+    --bd-violet-bg: #712cf9;
+    --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+    --bs-btn-font-weight: 600;
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-bg: var(--bd-violet-bg);
+    --bs-btn-border-color: var(--bd-violet-bg);
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-hover-bg: #6528e0;
+    --bs-btn-hover-border-color: #6528e0;
+    --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+    --bs-btn-active-color: var(--bs-btn-hover-color);
+    --bs-btn-active-bg: #5a23c8;
+    --bs-btn-active-border-color: #5a23c8;
+}
+
+.bd-mode-toggle {
+    z-index: 1500;
+}
+
+.bd-mode-toggle .bi {
+    width: 1em;
+    height: 1em;
+}
+
+.bd-mode-toggle .dropdown-menu .active .bi {
+    display: block !important;
+}
+
+
+.editorial-quote {
+  position: relative;
+  padding: 1rem 1rem;
+  font-family: Georgia, serif;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+@media (max-width: 575.98px) {
+  .editorial-quote {
+    font-size: 1.25rem !important;
+  }
+}
+
+.editorial-quote::before,
+.editorial-quote::after {
+  position: absolute;
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  line-height: 1;
+  color: silver;
+}
+
+.editorial-quote::before {
+  content: "“";
+  top: -1rem;
+  left: 0;
+}
+
+.editorial-quote::after {
+  content: "”";
+  bottom: -1rem;
+  right: 0;
+}
+
+.cover-ribbon {
+  position: absolute;
+  top: 1.5rem;
+  right: -3rem;
+  z-index: 1;
+  width: 12rem;
+  padding: 0.4rem 0;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, #e9d5ff, #a78bfa);
+  box-shadow: 0 2px 5px #00000040;
+  color: #3b0764;
+  font-size: 0.75rem;
+  line-height: 1.1;
+  text-align: center;
+  pointer-events: none;
+}
+
+.cover-ribbon strong {
+  font-size: 0.9rem;
+}

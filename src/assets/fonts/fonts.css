@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "Haas Grotesque";
+  src: url("./NHaasGroteskDSPro-65Md.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Haas Grotesque";
+  src: url("./NHaasGroteskDSPro-25Th.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+.heading {
+  font-family: "Haas Grotesque", sans-serif;
+  font-weight: 600;
+}
