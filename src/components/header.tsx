@@ -3,6 +3,7 @@ import heartlandLogo from '../assets/hl-logo.svg'
 import { FaBars, FaBluesky, FaGlobe, FaXTwitter, FaBook, FaPaypal } from 'react-icons/fa6'
 import { IoStarOutline } from 'react-icons/io5'
 import Button from 'react-bootstrap/Button'
+import Dropdown from 'react-bootstrap/Dropdown'
 import Offcanvas from 'react-bootstrap/Offcanvas'
 //import { ModePicker } from './mode-picker'
 
@@ -26,7 +27,7 @@ export function Header() {
                                 WebkitMask: `url("${heartlandLogo}") center / contain no-repeat`,
                             }}
                         />
-                        <span className="heading text-uppercase ls-1 d-none">utr.myheartland.co.uk</span>
+                        <span className="heading text-uppercase ls-1 d-none">gps.myheartland.co.uk</span>
                     </a>
                     <div className="d-flex align-items-center gap-2">
                         <nav className="d-none d-md-flex align-items-center" aria-label="Main navigation">
@@ -36,9 +37,16 @@ export function Header() {
                             <a href="https://sisterswiki.org" className="ms-3 me-3 text-white text-decoration-none" title="Sisters Wiki">
                                 <IoStarOutline className="mb-1" /> <span className="d-none d-xl-inline small">SistersWiki</span>
                             </a>
-                            <a href="https://scrapbook.myheartland.co.uk" className="ms-3 me-3 text-white text-decoration-none" title="Sisters Scrapbook 1982 - 1985">
-                                <FaBook className="mb-1" /> <span className="d-none d-xl-inline small">Scrapbook 1982 - 1985</span>
-                            </a>
+                            <Dropdown className="ms-3 me-3">
+                                <Dropdown.Toggle variant="link" id="archive-dropdown" className="p-0 text-white text-decoration-none" title="Sisters archives">
+                                    <FaBook className="mb-1" /> <span className="d-none d-xl-inline small">Archive projects</span>
+                                </Dropdown.Toggle>
+                                <Dropdown.Menu>
+                                    <Dropdown.Item href="https://scrapbook.myheartland.co.uk">Scrapbook <span className="text-secondary">1982 - 1985</span></Dropdown.Item>
+                                    <Dropdown.Item href="https://utr.myheartland.co.uk/">Underneath The Rock <span className="text-secondary">1990 - 1997</span></Dropdown.Item>
+                                    <Dropdown.Item href="https://gps.myheartland.co.uk/">Glasperlenspiel <span className="text-secondary">1998 - 2003</span></Dropdown.Item>
+                                </Dropdown.Menu>
+                            </Dropdown>
                             <a href="https://x.com/heartlandforum" className="ms-3 me-3 text-white" title="Follow us on X/Twitter">
                                 <FaXTwitter className="mb-1" />
                             </a>
@@ -75,6 +83,12 @@ export function Header() {
                         </a>
                         <a href="https://scrapbook.myheartland.co.uk" className="nav-link offcanvas-nav-link my-1" title="Sisters Scrapbook 1982 - 1985" onClick={() => setShowNav(false)}>
                             <FaBook className="me-2 mb-1" />Scrapbook 1982 - 1985
+                        </a>
+                        <a href="https://utr.myheartland.co.uk/" className="nav-link offcanvas-nav-link my-1" title="Underneath The Rock" onClick={() => setShowNav(false)}>
+                            <FaBook className="me-2 mb-1" />Underneath The Rock 1990 - 1997
+                        </a>
+                        <a href="https://gps.myheartland.co.uk/" className="nav-link offcanvas-nav-link my-1" title="Glasperlenspiel" onClick={() => setShowNav(false)}>
+                            <FaBook className="me-2 mb-1" />Glasperlenspiel 1998 - 2003
                         </a>
                         <a href="https://x.com/heartlandforum" className="nav-link offcanvas-nav-link my-1" title="Follow us on X/Twitter" onClick={() => setShowNav(false)}>
                             <FaXTwitter className="me-2 mb-1" />X / Twitter

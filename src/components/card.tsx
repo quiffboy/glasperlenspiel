@@ -53,8 +53,8 @@ export const ImageCard = ({ volume, page, total, height }: { volume: number; pag
                         alt={`Page ${page}`}
                     />
                 </a>    
-                <div className="card-body px-2">
-                    <div className="d-flex justify-content-between align-items-center">
+                <div className="card-body px-2 d-flex flex-column">
+                    <div className="d-flex justify-content-between align-items-center mt-auto">
                         <small className="text-body-tertiary">Page {page} <span className='d-none d-lg-inline-block'>/ {total}</span></small>
                         <div className="btn-group">
                             <Button onClick={handleShow} variant="outline-secondary" className="btn-sm">

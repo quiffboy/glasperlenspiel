@@ -1,4 +1,3 @@
-export function convertToRomanNumerals(num: number) {
-    const romanNumerals = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV"];
-    return romanNumerals[num - 1] || "";
+export function doubleDigitPad(num: number) {
+    return num.toString().padStart(2, "0");
 }

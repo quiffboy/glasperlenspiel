@@ -11,8 +11,8 @@ export const Footer = () => {
             <div className="container">
                 <div className="row">
                     <div className="col-12 col-md-6">
-                        <p className="mb-1">UTR originally published by <strong>The Reptile House</strong></p>
-                        <p className="mb-1">Scans kindly provided by forum members <strong>Gaijin</strong> and <strong>dtsom</strong></p>
+                        <p className="mb-1">GPS originally published by <strong>The C Foundation</strong> and <strong>The Glass Bead Collective</strong></p>
+                        <p className="mb-1">View their old website via <a href="https://web.archive.org/web/20221209101654/http://gps.tsom.org/">archive.org</a></p>
                         <p className="mb-1">
                             Made with <FaHeart className=" mb-1" /> by{' '}
                             <a href="https://quiff.report" className="text-decoration-none">
@@ -28,7 +28,7 @@ export const Footer = () => {
                     </div>
                     <div className="col text-md-end">
                         <p className="mb-4 small text-secondary">Preserved for historical and archival purposes. All original copyrights remain with their respective owners. Rights holders with concerns are welcome to contact us.</p>
-                        <p className="mb-4 small text-secondary">Download the full archive: <a href="https://assets.myheartland.co.uk/utr/UnderneathTheRock.zip" className="text-decoration-none">UnderneathTheRock.zip</a> (~378mb)</p>
+                        <p className="mb-4 small text-secondary">Download the full archive: <a href="https://assets.myheartland.co.uk/gps/GlasperlenspielArchive.zip" className="text-decoration-none">GlasperlenspielArchive.zip</a> (~47mb)</p>
                         <p className="mt-4">
                             <a href="https://myheartland.co.uk" className="text-decoration-none">
                                 <IoIosChatbubbles className="mb-1 me-1" />Join the discussion on Heartland Forum

@@ -2,7 +2,7 @@ const srcImageUrl = import.meta.env.VITE_SRC_IMAGE_URL;
 const srcImageNameFormat = import.meta.env.VITE_SRC_IMAGE_NAME_FORMAT;
 
 export function getPageCount(volume: number): number {
-    const key = `VITE_UTR${volume}_PAGE_COUNT`;
+    const key = `VITE_GPS${volume}_PAGE_COUNT`;
     const pageCount = Number(import.meta.env[key]);
 
     if (!Number.isInteger(pageCount) || pageCount < 1) {
